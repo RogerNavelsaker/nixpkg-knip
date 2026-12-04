@@ -26,11 +26,11 @@
       let
         pkgs = import nixpkgs { inherit system; };
 
-        version = "6.50.0";
+        version = "6.51.0";
 
         src = pkgs.fetchurl {
           url = "https://registry.npmjs.org/knip/-/knip-${version}.tgz";
-          hash = "sha256-/iCE6kM3SxMDBfWKovr5MzbdwJLfqEMiarit63sPJOg=";
+          hash = "sha256-0u4eGSlMQM311bPJ+tjzEIcIMSLOLEmwslwJDBeHHSQ=";
         };
 
         knip = pkgs.buildNpmPackage {
@@ -40,7 +40,7 @@
             cp ${./package-lock.json} package-lock.json
           '';
           npmDepsFetcherVersion = 2;
-          npmDepsHash = "sha256-iobUWhWoypJ33FW/vz2hYRAxnNUdtqeVk5xmWGcSl6k=";
+          npmDepsHash = "sha256-lnmdu/Tvky68QOWJtfLQI/f5dZ+YalWfkycK4dmLzFo=";
           npmFlags = [
             "--ignore-scripts"
             "--legacy-peer-deps"
